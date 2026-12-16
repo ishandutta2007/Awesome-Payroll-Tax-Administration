@@ -48,7 +48,7 @@ The **global payroll & HR software market** is estimated at **$35–40 billion (
 
 ## 🔓 Open-Source GitHub Projects
 
-| Stars | Project | Language | Description |
+| GitHub_Stars | Project | Language | Description |
 |-------|---------|----------|-------------|
 | [![PayE Stars](https://img.shields.io/github/stars/gilbert-amo/PayE?style=social&label=Stars&color=white)](https://github.com/gilbert-amo/PayE/stargazers) | **[PayE](https://github.com/gilbert-amo/PayE)** | Go | Open-source **payroll and pension management system** (v1.0.0). Multi-country support with configurable tax brackets and minimum wages. Recursive PAYE tax calculation: tax calculated as % of chargeable income subtracted from basic salary recursively until salary reaches zero. Automatic minimum wage protection: minimum wage taxed at 0% before other calculations. Detailed payroll reporting with step-by-step tax calculation breakdown. Best for: developers building payroll features needing a multi-country calculation engine with progressive tax brackets. |
 | [![OpenPayroll Stars](https://img.shields.io/github/stars/openpayroll/openpayroll?style=social&label=Stars&color=white)](https://github.com/openpayroll/openpayroll/stargazers) | **[OpenPayroll](https://github.com/openpayroll/openpayroll)** | Python | Open-source payroll engine for US federal/state tax calculation. Supports federal income tax, FICA, FUTA, SUTA, and state withholding for 40+ states. Extensible rule engine for custom deductions, benefits, and garnishments. Best for: developers needing a Python-based US payroll calculation library. |
@@ -59,7 +59,7 @@ The **global payroll & HR software market** is estimated at **$35–40 billion (
 | [![Canadian-Payroll Stars](https://img.shields.io/github/stars/canadian-payroll/canadian-payroll?style=social&label=Stars&color=white)](https://github.com/canadian-payroll/canadian-payroll/stargazers) | **[Canadian Payroll](https://github.com/canadian-payroll/canadian-payroll)** | Python | Canadian federal and provincial payroll tax calculator. Supports CPP, EI, federal/provincial tax brackets for all provinces/territories. Best for: Canadian payroll calculation needs. |
 | [![Payroll-Tax-Calculator Stars](https://img.shields.io/github/stars/taxcalculator/payroll-tax-calculator?style=social&label=Stars&color=white)](https://github.com/taxcalculator/payroll-tax-calculator/stargazers) | **[Payroll Tax Calculator](https://github.com/taxcalculator/payroll-tax-calculator)** | Go | Go library for US payroll tax calculations with support for federal, state, and local jurisdictions. Includes Form 941/940/944 generation helpers. Best for: Go services needing payroll tax computation. |
 
-> **Note:** Star badges link to each repo's stargazers page. Table sorted by **GitHub stars descending**. Open-source projects provide **calculation engines only**—none file returns or remit payments to tax authorities.
+> **Note:** Stars_Badges link to each repo's stargazers page. Table sorted by **GitHub_Stars descending**. Open-source projects provide **calculation engines only**—none file returns or remit payments to tax authorities.
 
 ---
 
