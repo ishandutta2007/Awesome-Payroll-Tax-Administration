@@ -64,13 +64,13 @@
     <!-- Hexagon 2 -->
     <polygon points="200,200 230,215 230,245 200,260 170,245 170,215" fill="#38bdf8">
       <animateTransform attributeName="transform" type="translate" values="0,0; 20,-10; 0,0" dur="5s" repeatCount="indefinite"/>
-      <animateTransform attributeName="transform" type="rotate" additive="sum" from="0 200 230" to "180 200 230" dur="15s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="rotate" additive="sum" from="0 200 230" to="180 200 230" dur="15s" repeatCount="indefinite"/>
     </polygon>
     
     <!-- Hexagon 3 -->
     <polygon points="1000,100 1025,110 1025,130 1000,140 975,130 975,110" fill="#a855f7">
       <animateTransform attributeName="transform" type="translate" values="0,0; -15,15; 0,0" dur="6s" repeatCount="indefinite"/>
-      <animateTransform attributeName="transform" type="rotate" additive="sum" from="0 1000 120" to "-180 1000 120" dur="12s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="rotate" additive="sum" from="0 1000 120" to="-180 1000 120" dur="12s" repeatCount="indefinite"/>
     </polygon>
     
     <!-- Small floating particles -->
